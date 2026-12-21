@@ -1,0 +1,46 @@
+THE SIX LABELS — copy these exactly into the gold_label column
+
+CONCEIVABILITY
+  From what can be coherently imagined, to what is possible, to a
+  conclusion about what things actually are.
+
+LEIBNIZ_LAW
+  Two things are distinct because one has a property the other lacks.
+  (Identicals share every property.)
+
+PARSIMONY
+  Where two theories fit the facts equally well, prefer the simpler.
+
+COMPOSITION
+  A property of a part doesn't transfer to the whole, or vice versa.
+
+COUNTEREXAMPLE
+  A single case where a general claim fails.
+
+EXCLUSION
+  Rules out all alternatives but one, typically by showing the others
+  violate an accepted constraint.
+
+
+RULES
+1. Label the FORM, not the topic. "Mary" is Jackson's knowledge
+   argument, but its form is a COUNTEREXAMPLE to physicalism.
+2. One label per item. If two fit, pick the one doing the most work
+   and write the conflict in the notes column.
+3. Write down EVERY item you hesitate on. Those rows are the most
+   valuable thing in the dataset — they're where the taxonomy is
+   weak, and that's a finding, not a failure.
+
+THE HARD PAIR (deliberate)
+CONCEIVABILITY vs COUNTEREXAMPLE. Chalmers's zombie world is both:
+conceivability in structure, counterexample to physicalism in function.
+This ambiguity is what the study measures.
+
+Decide your convention on item 1 and apply it consistently:
+  does the argument turn on the imagining itself (CONCEIVABILITY),
+  or on the case defeating a general claim (COUNTEREXAMPLE)?
+
+AFTER LABELING
+Note which labels ended up with very few items. A category with one or
+two instances can't support a consistency estimate, and collapsing it
+is a legitimate design decision to report.
