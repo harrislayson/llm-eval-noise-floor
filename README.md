@@ -35,8 +35,9 @@ Meaning) notes — Chalmers, Jackson, Churchland, Papineau, Searle, Block,
 Descartes, Swinburne, Parfit, Locke, Olson, Nagel, Benatar, Greaves, Singer,
 Kagan, plus eight of my own replies written during the course.
 
-Labeling them myself is the point: the bottleneck in LLM-labeling research is
-trustworthy labels, and I can defend every one because I know the material.
+I labeled them myself, from having taken the course. These are one
+non-expert annotator's judgments, not ground truth, so "accuracy" below means
+agreement with my labels, not correctness.
 
 ## The taxonomy, and one cut worth explaining
 
