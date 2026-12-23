@@ -97,7 +97,7 @@ The model was perfectly consistent on those items **and consistently disagreed w
 
 A single accuracy number collapses both into "wrong." They need completely different fixes: ambiguity calls for splitting or clarifying a category; stable disagreement calls for rewriting the definition or revisiting the gold label.
 
-**Note the pattern in the stable disagreements.** Four of the five PARSIMONY items (3, 10, 28, 33) were read as EXCLUSION, and all three COMPOSITION items (19, 35, 36) as CONCEIVABILITY. These aren't random errors — they are **two systematic definitional collisions**, which explains why PARSIMONY (20%) and COMPOSITION (17%) have the worst accuracy in the whole set.
+**Note the pattern in the stable disagreements.** Four of the five PARSIMONY items (3, 10, 28, 33) were read as EXCLUSION, and three of the six COMPOSITION items (19, 35, 36) as CONCEIVABILITY. These aren't random errors — they are **two systematic definitional collisions**, which explains why PARSIMONY (20%) and COMPOSITION (17%) have the worst accuracy in the whole set.
 
 ---
 
